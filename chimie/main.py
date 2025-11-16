@@ -444,6 +444,7 @@ async def main():
 
         screen.blit(font_right.render("Creat de Furdui Bogdan-Andrei, C.N.P Regina Maria Deva, Clasa 9M", True, (230, 230, 240)),  (int(WIDTH * 0.65),int(HEIGHT * 0.1)))
         screen.blit(font_right.render("Realizat in Python+PyGame, rulat Web cu PygBag", True, (230, 230, 240)), (int(WIDTH * 0.7),int(HEIGHT * 0.15)))
+        screen.blit(font_right.render("github.com/ElectronicEXE/Ionizare_atomi", True, (230, 230, 240)), (int(WIDTH * 0.71),int(HEIGHT * 0.15)))
 
         # Draw selected atom
         cx = int(WIDTH * 0.78)
@@ -493,3 +494,4 @@ async def main():
 # Entry point for Pygbag
 asyncio.run(main())
 pygame.quit()
+
